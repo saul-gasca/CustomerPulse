@@ -1,0 +1,51 @@
+# Datos y archivos pesados (el dataset Online Retail II va aquí)
+datasets/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# Modelos y artefactos entrenados
+*.pkl
+*.joblib
+*.pt
+*.pth
+models/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Variables de entorno / secretos
+.env
+*.env
+credentials.json
+*service-account*.json
+
+# Docker
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Airflow (para cuando llegues a esa fase)
+airflow/logs/
+airflow.cfg
+airflow.db
